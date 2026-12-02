@@ -131,36 +131,6 @@
 
 
 
-        <div class="ejercicio-box">
-          <h2 class="number-title" id="Teo:Dini"> Ejercicio  </h2>
-          <h3> Teorema de Dini (versión espacios métricos compactos) </h3>
-          <p>
-            Sea \((X,d)\) un espacio métrico compacto.
-          </p>
-          <p>
-            Sea \((f_n:X\to \mathbb{R})_{n=1}^\infty\) una sucesión de funciones continuas en \(X\).
-            Supón que: 
-            <ol>
-              <li>
-                para todo \(x\in X\) y  para todo \(n\in \mathbb{N}\) se cumple:
-                 \[ f_{n+1}(x) \leq f_n(x)\]
-              </li>
-              <li>
-                para todo \(x\in X\) el límite \(\lim_{n\to \infty}f_n(x)\) existe y la función 
-                \(f:X\to \mathbb{R}\) definida por 
-                \[
-                f(x)=\lim_{n\to \infty} f_n(x)
-                \]
-                es continua en \(X\).
-              </li>
-            </ol> 
-            <p>
-              Entonces \((f_n)_{n=1}^\infty\) converge uniformemente a \(f\) en \(X\).
-            </p>
-          </p>
-
-        </div>
-
 
   <div class="teorema-box">
     <h2 class="number-title" id="Teo:LimiteUnifContinuasEsContinua"> Teorema </h2>
@@ -308,15 +278,7 @@
 
   </div>
 
-  <div class="ejercicio-box">
-    <h2 class="number-title" id="Ejer:EvaluacionContinua"> Ejercicio </h2>
-    <p>
-      Sean \((X,d_X), (Y,d_Y)\) espacios métricos. Fija \(x\in X\) y define 
-      \(ev_x: C(X,Y)\to Y\) por \(ev_x(f)=f(x)\). Prueba que 
-      \(ev_x\) es una función continua. 
-    </p>
 
-  </div>
 
 
       <div class="definicion-box">
@@ -387,25 +349,6 @@
         </ul>
       </div>
 
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          Sean \((X,d_X), (Y,d_Y)\) espacios métricos, \(f:X\to Y\) y \(A\subseteq X\).
-          Prueba que si existen sucesiones \((a_n)_{n=1}^\infty, (b_n)_{n=1}^\infty\), contendidas 
-          en \(A\)  y un \(\varepsilon_0 >0\) que satisfacen: 
-          \[
-          \lim_{n\to \infty} d_X(a_n,b_n)=0, \quad d_Y(f(a_n), f(b_n)) \geq \varepsilon_0\quad \forall n,
-          \]
-          entonces 
-          \(f\) no es uniformemente continua en \(A\).
-        </p>
-
-      </div>
-
-
-
       <div class="teorema-box">
         <h2 class="number-title"> Teorema </h2>
         <p>
@@ -444,7 +387,6 @@
         </p>
       </div>
       </div>
-
 
 
 
@@ -507,18 +449,6 @@
         </ol>
       </div>
 
-
-
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          En \(C([a,b],\mathbb{R})\) considera la familia de funciones \(\mathcal{F}=\{f_m\}_{m\in (0,\infty)}\), 
-          donde \(f_m(t)=mt\). Prueba que \(\mathcal{F}\) no es uniformemente equicontinua en \([a,b]\). 
-        </p>
-
-      </div>
 
       <div class="lema-box">
         <h2 class="number-title" id="Lema:AuxArzelaAscoli"> Lema </h2>
@@ -795,428 +725,7 @@
       </div>
 
 
-      
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title" id="Ejer:EspacioFunAcotadas"> Ejercicio </h2>
-        <p>
-          Sea \(X\ne \emptyset\) un conjunto cualquiera. Por
-          \(\mathcal{B}(X)\) denotamos al conjunto de funciones
-          con valores reales, acotadas sobre \(X\). Es decir
-          \[
-          \mathcal{B}(X)=\{ f:X \to \mathbb{R} | \sup_{x\in X}\{|f(x)| \} <
-            \infty   \}
-          \]
-          Para \(f\in \mathcal{B}\) define
-          \[
-          \|f\|_\infty=\sup_{x\in X}\{ |f(x)|\}
-          \]
-          Prueba que \((\mathcal{B}(X), \|\cdot \|_\infty)\) es un espacio
-          vectorial normado.
-        </p>
-
-
-
-          <button class="respButton hvr-grow"> Respuesta </button>
-            <div class="resp-box flexbox">
-                <div class="flexbox">
-                  <iframe width="700" height="400" class="video"
-                      src="https://www.youtube.com/embed/RDuJidJr02I" allowfullscreen="true"> 
-                  </iframe>
-                    
-                </div>
-            </div>
-      </div>
-
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title" id="Teo:AcotadasEspacioBanach">  Ejercicio  </h2>
-        <p>
-          Sea \((X,d_X)\) un espacio métrico compacto. Entonces para toda \(f\in C(X,\mathbb{R})\),
-          \[
-          \|f\|_\infty:=\sup_{x\in X}\{|f(x)|\} < +\infty.
-          \] 
-          Prueba que 
-          \((C(X,Y), \| \cdot\|_\infty)\) es un espacio vectorial normado completo.
-        </p>
-       <!-- <button class="respButton hvr-grow"> Demostración </button>
-            <div class="resp-box">
-        <p>
-          Por el <a>Ejercicio 10.1</a> sólo resta probar que si \((f_n)_{n=1}^\infty \subset \mathcal{B}(X)\)
-          es Cauchy con respecto a \(\|\cdot\|_\infty\) entonces existe  \(f\in \mathcal{B}(X)\) tal que 
-          \[
-          \lim_{n\to \infty}\|f_n-f \|_\infty=0
-          \]
-        </p>
-        <p>
-          Primero notamos que para todo  \(\varepsilon> 0\) existe \(N\in \mathbb{N}\)
-          tal que  si \(n,m\geq N\) entonces 
-          \[
-          \leq \|f_n-f_m\|_\infty < \varepsilon.
-          \]
-          Pero por definición de la norma uniforme, para todo \(x\in X\) se sigue 
-          \begin{equation}\label{Eqn:AuxCompletezAcotadas}
-          |f_n(x)-f_m(x)|\leq \|f_n-f_m \|_\infty < \varepsilon.
-          \end{equation}
-          Asi que  la sucesión de reales \((f_n(x))_{n=1}^\infty\) es Cauchy y por lo tanto convergente.
-          Definimos \(f(x)=\lim_{n\to \infty} f_n(x)\).
-        </p>
-        <p>
-          El primer paso es probar que \(f\) es acotada. Para esto, para \(\varepsilon =1\) 
-          la ecuación \eqref{Eqn:AuxCompletezAcotadas} implica que dada \(x\in X\) fija 
-          \[
-          ||f_n(x)|-|f_m(x)|| \leq |f_n(x)-f_m(x)| < 1 \Rightarrow |f_n(x)|\leq 1+ |f_m(x)|
-          \]
-          para todo \(n,m\geq N\). Fijando \(m=N\) y tomando \(n\) que tienda a infinito llegamos a 
-          \[
-          |f(x)|\leq 1+ |f_m(x)|\leq 1+ \|f_m\|_\infty
-          \]
-          Al ser \(x\) arbitrario concluimos que \(f\) es acotada, es decir \(f\in \mathcal{B}(X)\).
-        </p>
-        <p>
-          Para terminar debemos de probar que \(\lim_{n\to \infty}\| f-f_n\|_\infty=0\). 
-          De la ecuación \eqref{Eqn:AuxCompletezAcotadas} tenemos que para todo \(x\in X\)
-          \[
-          |f_n(x)-f_m(x)| < \varepsilon
-          \]
-          para todos \(n,m\geq N\). Si fijamos \(m\geq N\) y hacemos \(n\) tender a infinito llegamos a 
-          \[
-          |f(x)-f_m(x)|\leq \varepsilon.
-          \]
-          Pero \(x\) es arbitrario así que si tomamos supremo sobre \(x\in X\) obtenemos 
-          \[
-          \|f-f_n\|_\infty < \varepsilon
-          \]
-          Finalmente, ya que la desigualdad anterior es válida para todo \(m\geq N\) concluimos 
-          \(\lim_{m\to \infty}\| f-f_m\|=0\).
-        </p>
-      </div>-->
-      </div>
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-
-        <h3> Arzelá-Ascoli (versión 2)</h3>
-        <p>
-          Sea \((X,d_X)\) un espacio métrico compacto.
-        </p>
-        <p>
-          Un subconjunto \(\mathcal{F} \subseteq C(X,\mathbb{R})\) es compacto, en 
-          \((C(X,\mathbb{R}),\|\cdot\|_\infty)\), si y sólo si 
-          <ol>
-            <li>
-              \(\mathcal{F}\) es cerrado (con respecto a la norma \(\|\cdot\|_\infty\)),
-            </li>
-            <li>
-              para todo \(x\in X\), \(\sup_{f\in \mathcal{F}}\{|f(x)|\} < +\infty\),
-            </li>
-            <li>
-              \(\mathcal{F}\) es uniformemente equicontinua.
-            </li>
-          </ol>
-
-      </div>
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-
-        <h3> Arzelá-Ascoli (versión 3)</h3>
-        <p>
-          Sea \((X,d_X)\) un espacio métrico compacto.
-        </p>
-        <p>
-          Un subconjunto \(\mathcal{F} \subseteq C(X,\mathbb{R})\) es compacto, en 
-          \((C(X,\mathbb{R}),\|\cdot\|_\infty)\), si y sólo si 
-          <ol>
-            <li>
-              \(\mathcal{F}\) es cerrado (con respecto a la norma \(\|\cdot\|_\infty\)),
-            </li>
-            <li>
-              \(\mathcal{F}\) es acotado (con respecto a la norma \(\|\cdot\|_\infty\)),
-            </li>
-            <li>
-              \(\mathcal{F}\) es uniformemente equicontinua.
-            </li>
-          </ol>
-
-      </div>
-
-        <div class="ejercicio-box">
-          <h2 class="number-title"> Ejercicio </h2>
-          <p>
-            Por \(C^{(1)}([a,b])\) denotamos al conjunto de funciones
-            \(f:[a,b]\to \mathbb{R}\) con las propiedades de que:
-            <ul>
-            <li> \(f\) es continua en todo \([a,b]\),</li>
-            <li> \(f'\) existe y es continua en todo \([a,b]\).</li>
-          </ul>
-          </p>
-          <p>
-          Para  \(f\in C^{(1)}([a,b])\) definimos
-          \[
-          \|f\|_{C^{(1)}}=\max_{x\in [a,b]}\{|f(x)|\}+\max_{x\in [a,b]}\{ |f'(x)|\}
-          \]
-          Prueba que el espacio \((C^{(1)}([a,b]),\|\cdot\|_{C^{(1)}})\)
-          es completo.
-          </p>
-        </div>
-
-       
-       <div class="ejercicio-box">
-        <h2 class="number-title" id="Ejer:EspacioFunAcotadas"> Ejercicio </h2>
-        <p>
-          Sea \(X\ne \emptyset\) un conjunto cualquiera y \((Y,d_Y)\) 
-          un espacio métrico completo. Por
-          \(\mathcal{B}(X,Y)\) denotamos al conjunto de funciones acotadas 
-          de \(X\) en \(Y\). Es decir \(f\in \mathcal{B}_Y(X)\) 
-          si y sólo si existe un \(y_0\in Y\) y \(R>0\) tal que 
-          \(d_Y(f(x),y_0) \leq R\) para toda \(x\in X\). 
-        </p>
-        <ol> 
-            <li>
-                Usando la definición de diámetro de un conjunto prueba que 
-                \(f\in \mathcal{B}(X,Y)\) si y sólo si \(\textrm{diam} (f(X))< +\infty\).
-            </li>
-            <li>
-                Para \(f,g \in \mathcal{B}\) definimos 
-                \[
-                d_\infty(f,g)=\sup_{x\in X}\{d_Y(f(x),g(x))\}
-                \]
-                Prueba que \((\mathcal{B}(X,Y),d_\infty)\) es un espacio métrico completo.
-            </li>
-        </ol>    
-         </div>
-
-       
-
-
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          Sean \((X,d_X), (Y,d_Y)\) espacios métricos y
-          \(f:X\to Y\) uniformemente continua.
-        </p>
-        <p>
-          Utilizando la noción de <a href="./S2.html#Ejer:Diametro">diámetro</a> prueba que
-          para toda \(\varepsilon > 0\) existe \(\delta >0\), tal que
-          \[
-          \operatorname{diam}(A) < \delta \Rightarrow
-          \operatorname{diam}(f(A)) \leq \varepsilon
-          \]
-          donde \(A\) es cualquier subconjunto de \(X\).
-        </p>
-      </div>
-
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          Prueba que la función \(f:[0,\infty)\to \mathbb{R}\), \(f(x)=\sqrt{x}\),
-          es uniformemente continua en \([0,\infty)\).
-        </p>
-        <p>
-          Sugerencia: prueba la desigualdad, \(|\sqrt{a}-\sqrt{b}|\leq \sqrt{|a-b|}\),
-          válida para todos \(a,b\in \mathbb{R}\).
-        </p>
-      </div>
-
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          Supon que \(f:\mathbb{R}\to \mathbb{R}\) es una función continua en
-          todo \(\mathbb{R}\) y que \(\lim_{x\to \pm \infty} f(x)=0\). Prueba
-          que \(f\) es uniformemente continua en \(\mathbb{R}\).
-        </p>
-      </div>
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <ol>
-        <li>
-          Da una ejemplo de una función continua y acotada \(f:\mathbb{R}\to \mathbb{R}\)
-          que no sea uniformemente continua.
-        </li>
-        <li>
-          Da un ejemplo de una función continua y uniformemente continua
-          \(f:\mathbb{R}\to \mathbb{R}\) que no sea acotada.
-        </li>
-        </ol>
-      </div>
-
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          Sea \(f:(a,b)\to \mathbb{R}\) una función uniformemente continua
-          en \((a,b)\). Prueba que \(f\) es acotada en \((a,b)\).
-        </p>
-      </div>
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title" id="Ejer:FuncionesLipschitz"> Ejercicio  </h2>
-        <p>
-          Una función entre dos espacios métricos \(f:(X,d_X)\to (Y,d_Y)\)
-          se llama Lipschitz de orden \(\alpha \), donde  \(\alpha \in (0,\infty) \) es una
-          constante, si existe una constate \(K>0\) que satisface:
-          \[
-          d_Y(f(x_1), f(x_2)) \leq K (d(x_1,x_2))^\alpha
-          \]
-          para todos \(x_1,x_2\in X\).
-        </p>
-        <ol>
-          <li>
-          Prueba que toda función Lipschitz de orden \(\alpha\) es
-          uniformemente continua.
-          </li>
-          <li>
-            <p>
-            Prueba que si \(f:\mathbb{R}\to \mathbb{R}\) es  Lipschitz de orden \(\alpha\) y
-            \(\alpha >1\) entonces \(f\) es una función constante. Sugerencia:
-            investiga si la función es diferenciable.
-            </p>
-
-          </li>
-        </ol>
-      </div>
-
-      <div class="ejercicio-box">
-        <h2 class="number-title" id="Ejer:UnifContinuaYSucCercanas"> Ejercicio </h2>
-          <p>
-            Sean \((X,d_X), (Y,d_Y)\) espacios métricos y
-            \(f:X\to Y\).
-          </p>
-          <p>
-            Prueba que \(f\) es uniformemente continua en \(X\) si y sólo si
-            para cualesquiera par de sucesiones \((a_n)_{n=1}^\infty, (b_n)_{n=1}^\infty\)
-            en \(X\) con la propiedad de que
-            \[
-            \lim_{n\to \infty} d_X(a_n,b_n)=0
-            \]
-            se cumple que
-            \[
-            \lim_{n\to \infty} d_Y(f(a_n),f(b_n))=0.
-            \]
-          </p>
-          <p>
-            Sugerencia: para el regreso supon que \(f\) no es uniformemente continua
-            y llega a una contradicción.
-          </p>
-          <button class="respButton hvr-grow"> Demostración </button>
-              <div class="resp-box">
-          <p>
-          \(\Rightarrow ] \) Supongamos que \(f\) es uniformemente continua en \(X\) y que 
-          las sucesiones \((a_n)_{n=1}^\infty, (b_n)_{n=1}^\infty\) satisfacen 
-          \begin{equation}\label{Eqn:AuxEjerCharcContUnfir} 
-          \lim_{n\to \infty} d_X(a_n,b_n)=0.
-          \end{equation}
-          </p>
-          <p>
-            Debemos de probar que \(\lim_{n\to infty} d_Y(f(a_n),f(b_n))=0\). Sea \(\varepsilon >0\). 
-            Por continuidad uniforme existe una \(\delta > 0\) tal que si \(a,b \in X\) con 
-            \(d_X(a,b)< \delta\) entonces \(d_Y(f(a),f(b))< \varepsilon\). Ahora, por \eqref{Eqn:AuxEjerCharcContUnfir}
-            existe una \(N\in \mathbb{N}\) tal que si \(n \geq N\), \(d_X(a_n,b_n)< \delta \) y en consecuencia 
-            \(d_Y(f(a_n),f(b_n))< \varepsilon\), para toda \(n \geq N\).
-          </p>
-          <p>
-            \(\Leftarrow ]\) Esta parte la hacemos por contrapositiva. Supongamos que 
-            \(f\) NO es uniformemente continua en \(X\). Como consecuencia existe un 
-            \(\varepsilon_0 >0\) tal que para todo \(\delta > 0\) existen puntos \(a,b\in X\)
-            tal que \(d_X(a,b)< \delta\) pero \(d_Y(f(a_n),f(b_n) \geq \varepsilon_0\). Tomando 
-            valores de \(\delta\) de la forma \(\delta=1/n\) se construyen sucesiones \((a_n)_{n=1}^\infty\),
-            \((b_n)_{n=1}^\infty\) con \(\lim_{n\to \infty} d_X(a_n,b_n) \leq 1/n\) pero 
-            \(d_Y(f(a_n),f(b_n)) \geq \varepsilon_0\) para toda \(n\), por lo que 
-            \[
-            \lim_{n\to \infty}d_X(a_n,b_n)=0, \quad \lim_{n\to infty} d_Y(f(a_n),f(b_n)) \ne 0.
-            \]
-          </p>
-        </div>
-      </div>
-
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          Prueba que una función uniformemente continua, \(f:X\to Y\), manda sucesiones de Cauchy
-          en sucesiones de Cauchy.
-        </p>
-      </div>
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          Si \(f:(X,d_X)\to (Y,d_Y)\) es una función uniformemente continua
-          en \(X\) prueba que \(f\) manda subconjuntos totalmente acotados
-          en subconjuntos talmente acotados.
-        </p>
-      </div>
-
-
-      
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          Sea \((f_n:[a,b]\to \mathbb{R})_{n=1}^\infty\) una sucesión de funciones diferenciables 
-          que satisface: 
-          <ol>
-            <li>
-              existe \(M>0\) tal que \(|f_n'(x)|\leq M\), para toda \(n\in \mathbb{N}\) y toda  \(x\in [a,b]\),
-            </li>
-            <li>
-              existe un \(x_0\in [a,b]\) tal que \(\sup_{n\in \mathbb{N}}\{ |f_n(x_0)|\} < +\infty\)
-            </li>
-          </ol> 
-          Prueba que \((f_n)_{n=1}^\infty\) admite una subsucesión convergente en \((C([a,b]),\|\cdot\|_\infty)\).
-        </p>
-        <p>
-          Además da un ejemplo que muestre que la condición 2 no puede ser eliminada.
-        </p>
-
-      </div>
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          Para \(K>0\) y \(\alpha \in (0,1]\) define 
-          \[
-          \mathcal{F}=\{f\in \rm{Lip}_K(\alpha)| f(0)=0 \}
-          \]
-          Prueba que \(\mathcal{F}\) es un subconjunto compaco de \(C([0,1])\).
-        </p>
-
-      </div>
-
-
-      <div class="ejercicio-box">
-        <h2 class="number-title"> Ejercicio </h2>
-        <p>
-          Dado un intervalo \([a,b]\subset \mathbb{R}\), por \(\rm{Iso}([a,b])\) denotamos al conjunto 
-          de todas las isometrías  de \([a,b]\) en \([a,b]\).  Es decir \(f\in \rm{Iso}([a,b])\) sii 
-          \(f:[a,b]\to [a,b]\) y \(d(x,y)=d(f(x),f(y))\), para toda \(x,y\in [a,b]\).
-        </p>
-        <p>
-          Prueba que \(\rm{Iso}([a,b])\) es un subconjunto compacto de \(C([a,b])\). 
-        </p>
-
-
-      </div>
-
-
-      <div class="teorema-box">
+            <div class="teorema-box">
         <h2 class="number-title" id="Teo:ExtensionFunUnifCont"> Teorema </h2>
         <p>
           Sean \((X,d_X), (Y,d_Y)\) espacios métricos y \(D\subseteq X\).
@@ -1400,6 +909,516 @@
       </div>
 
 
+  <div class="ejercicio-box">
+    <h2 class="number-title" id="Ejer:EvaluacionContinua"> Ejercicio </h2>
+    <p>
+      Sean \((X,d_X), (Y,d_Y)\) espacios métricos. Fija \(x\in X\) y define 
+      \(ev_x: C(X,Y)\to Y\) por \(ev_x(f)=f(x)\). Prueba que 
+      \(ev_x\) es una función continua. 
+    </p>
+
+  </div>
+
+        <div class="ejercicio-box">
+          <h2 class="number-title" id="Teo:Dini"> Ejercicio  </h2>
+          <h3> Teorema de Dini (versión espacios métricos compactos) </h3>
+          <p>
+            Sea \((X,d)\) un espacio métrico compacto.
+          </p>
+          <p>
+            Sea \((f_n:X\to \mathbb{R})_{n=1}^\infty\) una sucesión de funciones continuas en \(X\).
+            Supón que: 
+            <ol>
+              <li>
+                para todo \(x\in X\) y  para todo \(n\in \mathbb{N}\) se cumple:
+                 \[ f_{n+1}(x) \leq f_n(x)\]
+              </li>
+              <li>
+                para todo \(x\in X\) el límite \(\lim_{n\to \infty}f_n(x)\) existe y la función 
+                \(f:X\to \mathbb{R}\) definida por 
+                \[
+                f(x)=\lim_{n\to \infty} f_n(x)
+                \]
+                es continua en \(X\).
+              </li>
+            </ol> 
+            <p>
+              Entonces \((f_n)_{n=1}^\infty\) converge uniformemente a \(f\) en \(X\).
+            </p>
+          </p>
+
+        </div>
+
+
+
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title" id="Ejer:EspacioFunAcotadas"> Ejercicio </h2>
+        <p>
+          Sea \(X\ne \emptyset\) un conjunto cualquiera. Por
+          \(\mathcal{B}(X)\) denotamos al conjunto de funciones
+          con valores reales, acotadas sobre \(X\). Es decir
+          \[
+          \mathcal{B}(X)=\{ f:X \to \mathbb{R} | \sup_{x\in X}\{|f(x)| \} <
+            \infty   \}
+          \]
+          Para \(f\in \mathcal{B}\) define
+          \[
+          \|f\|_\infty=\sup_{x\in X}\{ |f(x)|\}
+          \]
+          Prueba que \((\mathcal{B}(X), \|\cdot \|_\infty)\) es un espacio
+          vectorial normado.
+        </p>
+
+
+
+          <button class="respButton hvr-grow"> Respuesta </button>
+            <div class="resp-box flexbox">
+                <div class="flexbox">
+                  <iframe width="700" height="400" class="video"
+                      src="https://www.youtube.com/embed/RDuJidJr02I" allowfullscreen="true"> 
+                  </iframe>
+                    
+                </div>
+            </div>
+      </div>
+
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title" id="Teo:AcotadasEspacioBanach">  Ejercicio  </h2>
+        <p>
+          Sea \((X,d_X)\) un espacio métrico compacto. Entonces para toda \(f\in C(X,\mathbb{R})\),
+          \[
+          \|f\|_\infty:=\sup_{x\in X}\{|f(x)|\} < +\infty.
+          \] 
+          Prueba que 
+          \((C(X,Y), \| \cdot\|_\infty)\) es un espacio vectorial normado completo.
+        </p>
+       <!-- <button class="respButton hvr-grow"> Demostración </button>
+            <div class="resp-box">
+        <p>
+          Por el <a>Ejercicio 10.1</a> sólo resta probar que si \((f_n)_{n=1}^\infty \subset \mathcal{B}(X)\)
+          es Cauchy con respecto a \(\|\cdot\|_\infty\) entonces existe  \(f\in \mathcal{B}(X)\) tal que 
+          \[
+          \lim_{n\to \infty}\|f_n-f \|_\infty=0
+          \]
+        </p>
+        <p>
+          Primero notamos que para todo  \(\varepsilon> 0\) existe \(N\in \mathbb{N}\)
+          tal que  si \(n,m\geq N\) entonces 
+          \[
+          \leq \|f_n-f_m\|_\infty < \varepsilon.
+          \]
+          Pero por definición de la norma uniforme, para todo \(x\in X\) se sigue 
+          \begin{equation}\label{Eqn:AuxCompletezAcotadas}
+          |f_n(x)-f_m(x)|\leq \|f_n-f_m \|_\infty < \varepsilon.
+          \end{equation}
+          Asi que  la sucesión de reales \((f_n(x))_{n=1}^\infty\) es Cauchy y por lo tanto convergente.
+          Definimos \(f(x)=\lim_{n\to \infty} f_n(x)\).
+        </p>
+        <p>
+          El primer paso es probar que \(f\) es acotada. Para esto, para \(\varepsilon =1\) 
+          la ecuación \eqref{Eqn:AuxCompletezAcotadas} implica que dada \(x\in X\) fija 
+          \[
+          ||f_n(x)|-|f_m(x)|| \leq |f_n(x)-f_m(x)| < 1 \Rightarrow |f_n(x)|\leq 1+ |f_m(x)|
+          \]
+          para todo \(n,m\geq N\). Fijando \(m=N\) y tomando \(n\) que tienda a infinito llegamos a 
+          \[
+          |f(x)|\leq 1+ |f_m(x)|\leq 1+ \|f_m\|_\infty
+          \]
+          Al ser \(x\) arbitrario concluimos que \(f\) es acotada, es decir \(f\in \mathcal{B}(X)\).
+        </p>
+        <p>
+          Para terminar debemos de probar que \(\lim_{n\to \infty}\| f-f_n\|_\infty=0\). 
+          De la ecuación \eqref{Eqn:AuxCompletezAcotadas} tenemos que para todo \(x\in X\)
+          \[
+          |f_n(x)-f_m(x)| < \varepsilon
+          \]
+          para todos \(n,m\geq N\). Si fijamos \(m\geq N\) y hacemos \(n\) tender a infinito llegamos a 
+          \[
+          |f(x)-f_m(x)|\leq \varepsilon.
+          \]
+          Pero \(x\) es arbitrario así que si tomamos supremo sobre \(x\in X\) obtenemos 
+          \[
+          \|f-f_n\|_\infty < \varepsilon
+          \]
+          Finalmente, ya que la desigualdad anterior es válida para todo \(m\geq N\) concluimos 
+          \(\lim_{m\to \infty}\| f-f_m\|=0\).
+        </p>
+      </div>-->
+      </div>
+
+
+       <div class="ejercicio-box">
+          <h2 class="number-title"> Ejercicio </h2>
+          <p>
+            Por \(C^{(1)}([a,b])\) denotamos al conjunto de funciones
+            \(f:[a,b]\to \mathbb{R}\) con las propiedades de que:
+            <ul>
+            <li> \(f\) es continua en todo \([a,b]\),</li>
+            <li> \(f'\) existe y es continua en todo \([a,b]\).</li>
+          </ul>
+          </p>
+          <p>
+          Para  \(f\in C^{(1)}([a,b])\) definimos
+          \[
+          \|f\|_{C^{(1)}}=\max_{x\in [a,b]}\{|f(x)|\}+\max_{x\in [a,b]}\{ |f'(x)|\}
+          \]
+          Prueba que el espacio \((C^{(1)}([a,b]),\|\cdot\|_{C^{(1)}})\)
+          es completo.
+          </p>
+        </div>
+
+
+        <div class="ejercicio-box">
+        <h2 class="number-title" id="Ejer:EspacioFunAcotadas"> Ejercicio </h2>
+        <p>
+          Sea \(X\ne \emptyset\) un conjunto cualquiera y \((Y,d_Y)\) 
+          un espacio métrico completo. Por
+          \(\mathcal{B}(X,Y)\) denotamos al conjunto de funciones acotadas 
+          de \(X\) en \(Y\). Es decir \(f\in \mathcal{B}_Y(X)\) 
+          si y sólo si existe un \(y_0\in Y\) y \(R>0\) tal que 
+          \(d_Y(f(x),y_0) \leq R\) para toda \(x\in X\). 
+        </p>
+        <ol> 
+            <li>
+                Usando la definición de diámetro de un conjunto prueba que 
+                \(f\in \mathcal{B}(X,Y)\) si y sólo si \(\textrm{diam} (f(X))< +\infty\).
+            </li>
+            <li>
+                Para \(f,g \in \mathcal{B}\) definimos 
+                \[
+                d_\infty(f,g)=\sup_{x\in X}\{d_Y(f(x),g(x))\}
+                \]
+                Prueba que \((\mathcal{B}(X,Y),d_\infty)\) es un espacio métrico completo.
+            </li>
+        </ol>    
+         </div>
+
+
+      
+
+
+
+
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          Sean \((X,d_X), (Y,d_Y)\) espacios métricos, \(f:X\to Y\) y \(A\subseteq X\).
+          Prueba que si existen sucesiones \((a_n)_{n=1}^\infty, (b_n)_{n=1}^\infty\), contendidas 
+          en \(A\)  y un \(\varepsilon_0 >0\) que satisfacen: 
+          \[
+          \lim_{n\to \infty} d_X(a_n,b_n)=0, \quad d_Y(f(a_n), f(b_n)) \geq \varepsilon_0\quad \forall n,
+          \]
+          entonces 
+          \(f\) no es uniformemente continua en \(A\).
+        </p>
+
+      </div>
+
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          Sean \((X,d_X), (Y,d_Y)\) espacios métricos y
+          \(f:X\to Y\) uniformemente continua.
+        </p>
+        <p>
+          Utilizando la noción de <a href="./S2.html#Ejer:Diametro">diámetro</a> prueba que
+          para toda \(\varepsilon > 0\) existe \(\delta >0\), tal que
+          \[
+          \operatorname{diam}(A) < \delta \Rightarrow
+          \operatorname{diam}(f(A)) \leq \varepsilon
+          \]
+          donde \(A\) es cualquier subconjunto de \(X\).
+        </p>
+      </div>
+
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          Prueba que la función \(f:[0,\infty)\to \mathbb{R}\), \(f(x)=\sqrt{x}\),
+          es uniformemente continua en \([0,\infty)\).
+        </p>
+        <p>
+          Sugerencia: prueba la desigualdad, \(|\sqrt{a}-\sqrt{b}|\leq \sqrt{|a-b|}\),
+          válida para todos \(a,b\in \mathbb{R}\).
+        </p>
+      </div>
+
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          Supon que \(f:\mathbb{R}\to \mathbb{R}\) es una función continua en
+          todo \(\mathbb{R}\) y que \(\lim_{x\to \pm \infty} f(x)=0\). Prueba
+          que \(f\) es uniformemente continua en \(\mathbb{R}\).
+        </p>
+      </div>
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <ol>
+        <li>
+          Da una ejemplo de una función continua y acotada \(f:\mathbb{R}\to \mathbb{R}\)
+          que no sea uniformemente continua.
+        </li>
+        <li>
+          Da un ejemplo de una función continua y uniformemente continua
+          \(f:\mathbb{R}\to \mathbb{R}\) que no sea acotada.
+        </li>
+        </ol>
+      </div>
+
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          Sea \(f:(a,b)\to \mathbb{R}\) una función uniformemente continua
+          en \((a,b)\). Prueba que \(f\) es acotada en \((a,b)\).
+        </p>
+      </div>
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title" id="Ejer:FuncionesLipschitz"> Ejercicio  </h2>
+        <p>
+          Una función entre dos espacios métricos \(f:(X,d_X)\to (Y,d_Y)\)
+          se llama Lipschitz de orden \(\alpha \), donde  \(\alpha \in (0,\infty) \) es una
+          constante, si existe una constate \(K>0\) que satisface:
+          \[
+          d_Y(f(x_1), f(x_2)) \leq K (d(x_1,x_2))^\alpha
+          \]
+          para todos \(x_1,x_2\in X\).
+        </p>
+        <ol>
+          <li>
+          Prueba que toda función Lipschitz de orden \(\alpha\) es
+          uniformemente continua.
+          </li>
+          <li>
+            <p>
+            Prueba que si \(f:\mathbb{R}\to \mathbb{R}\) es  Lipschitz de orden \(\alpha\) y
+            \(\alpha >1\) entonces \(f\) es una función constante. Sugerencia:
+            investiga si la función es diferenciable.
+            </p>
+
+          </li>
+        </ol>
+      </div>
+
+      <div class="ejercicio-box">
+        <h2 class="number-title" id="Ejer:UnifContinuaYSucCercanas"> Ejercicio </h2>
+          <p>
+            Sean \((X,d_X), (Y,d_Y)\) espacios métricos y
+            \(f:X\to Y\).
+          </p>
+          <p>
+            Prueba que \(f\) es uniformemente continua en \(X\) si y sólo si
+            para cualesquiera par de sucesiones \((a_n)_{n=1}^\infty, (b_n)_{n=1}^\infty\)
+            en \(X\) con la propiedad de que
+            \[
+            \lim_{n\to \infty} d_X(a_n,b_n)=0
+            \]
+            se cumple que
+            \[
+            \lim_{n\to \infty} d_Y(f(a_n),f(b_n))=0.
+            \]
+          </p>
+          <p>
+            Sugerencia: para el regreso supon que \(f\) no es uniformemente continua
+            y llega a una contradicción.
+          </p>
+          <button class="respButton hvr-grow"> Demostración </button>
+              <div class="resp-box">
+          <p>
+          \(\Rightarrow ] \) Supongamos que \(f\) es uniformemente continua en \(X\) y que 
+          las sucesiones \((a_n)_{n=1}^\infty, (b_n)_{n=1}^\infty\) satisfacen 
+          \begin{equation}\label{Eqn:AuxEjerCharcContUnfir} 
+          \lim_{n\to \infty} d_X(a_n,b_n)=0.
+          \end{equation}
+          </p>
+          <p>
+            Debemos de probar que \(\lim_{n\to infty} d_Y(f(a_n),f(b_n))=0\). Sea \(\varepsilon >0\). 
+            Por continuidad uniforme existe una \(\delta > 0\) tal que si \(a,b \in X\) con 
+            \(d_X(a,b)< \delta\) entonces \(d_Y(f(a),f(b))< \varepsilon\). Ahora, por \eqref{Eqn:AuxEjerCharcContUnfir}
+            existe una \(N\in \mathbb{N}\) tal que si \(n \geq N\), \(d_X(a_n,b_n)< \delta \) y en consecuencia 
+            \(d_Y(f(a_n),f(b_n))< \varepsilon\), para toda \(n \geq N\).
+          </p>
+          <p>
+            \(\Leftarrow ]\) Esta parte la hacemos por contrapositiva. Supongamos que 
+            \(f\) NO es uniformemente continua en \(X\). Como consecuencia existe un 
+            \(\varepsilon_0 >0\) tal que para todo \(\delta > 0\) existen puntos \(a,b\in X\)
+            tal que \(d_X(a,b)< \delta\) pero \(d_Y(f(a_n),f(b_n) \geq \varepsilon_0\). Tomando 
+            valores de \(\delta\) de la forma \(\delta=1/n\) se construyen sucesiones \((a_n)_{n=1}^\infty\),
+            \((b_n)_{n=1}^\infty\) con \(\lim_{n\to \infty} d_X(a_n,b_n) \leq 1/n\) pero 
+            \(d_Y(f(a_n),f(b_n)) \geq \varepsilon_0\) para toda \(n\), por lo que 
+            \[
+            \lim_{n\to \infty}d_X(a_n,b_n)=0, \quad \lim_{n\to infty} d_Y(f(a_n),f(b_n)) \ne 0.
+            \]
+          </p>
+        </div>
+      </div>
+
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          Prueba que una función uniformemente continua, \(f:X\to Y\), manda sucesiones de Cauchy
+          en sucesiones de Cauchy.
+        </p>
+      </div>
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          Si \(f:(X,d_X)\to (Y,d_Y)\) es una función uniformemente continua
+          en \(X\) prueba que \(f\) manda subconjuntos totalmente acotados
+          en subconjuntos talmente acotados.
+        </p>
+      </div>
+
+
+
+      
+
+
+
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          En \(C([a,b],\mathbb{R})\) considera la familia de funciones \(\mathcal{F}=\{f_m\}_{m\in (0,\infty)}\), 
+          donde \(f_m(t)=mt\). Prueba que \(\mathcal{F}\) no es uniformemente equicontinua en \([a,b]\). 
+        </p>
+
+      </div>
+
+      
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+
+        <h3> Arzelá-Ascoli (versión 2)</h3>
+        <p>
+          Sea \((X,d_X)\) un espacio métrico compacto.
+        </p>
+        <p>
+          Un subconjunto \(\mathcal{F} \subseteq C(X,\mathbb{R})\) es compacto, en 
+          \((C(X,\mathbb{R}),\|\cdot\|_\infty)\), si y sólo si 
+          <ol>
+            <li>
+              \(\mathcal{F}\) es cerrado (con respecto a la norma \(\|\cdot\|_\infty\)),
+            </li>
+            <li>
+              para todo \(x\in X\), \(\sup_{f\in \mathcal{F}}\{|f(x)|\} < +\infty\),
+            </li>
+            <li>
+              \(\mathcal{F}\) es uniformemente equicontinua.
+            </li>
+          </ol>
+
+      </div>
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+
+        <h3> Arzelá-Ascoli (versión 3)</h3>
+        <p>
+          Sea \((X,d_X)\) un espacio métrico compacto.
+        </p>
+        <p>
+          Un subconjunto \(\mathcal{F} \subseteq C(X,\mathbb{R})\) es compacto, en 
+          \((C(X,\mathbb{R}),\|\cdot\|_\infty)\), si y sólo si 
+          <ol>
+            <li>
+              \(\mathcal{F}\) es cerrado (con respecto a la norma \(\|\cdot\|_\infty\)),
+            </li>
+            <li>
+              \(\mathcal{F}\) es acotado (con respecto a la norma \(\|\cdot\|_\infty\)),
+            </li>
+            <li>
+              \(\mathcal{F}\) es uniformemente equicontinua.
+            </li>
+          </ol>
+
+      </div>
+
+       
+       
+       
+       
+
+
+
+      
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          Sea \((f_n:[a,b]\to \mathbb{R})_{n=1}^\infty\) una sucesión de funciones diferenciables 
+          que satisface: 
+          <ol>
+            <li>
+              existe \(M>0\) tal que \(|f_n'(x)|\leq M\), para toda \(n\in \mathbb{N}\) y toda  \(x\in [a,b]\),
+            </li>
+            <li>
+              existe un \(x_0\in [a,b]\) tal que \(\sup_{n\in \mathbb{N}}\{ |f_n(x_0)|\} < +\infty\)
+            </li>
+          </ol> 
+          Prueba que \((f_n)_{n=1}^\infty\) admite una subsucesión convergente en \((C([a,b]),\|\cdot\|_\infty)\).
+        </p>
+        <p>
+          Además da un ejemplo que muestre que la condición 2 no puede ser eliminada.
+        </p>
+
+      </div>
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          Para \(K>0\) y \(\alpha \in (0,1]\) define 
+          \[
+          \mathcal{F}=\{f\in \rm{Lip}_K(\alpha)| f(0)=0 \}
+          \]
+          Prueba que \(\mathcal{F}\) es un subconjunto compaco de \(C([0,1])\).
+        </p>
+
+      </div>
+
+
+      <div class="ejercicio-box">
+        <h2 class="number-title"> Ejercicio </h2>
+        <p>
+          Dado un intervalo \([a,b]\subset \mathbb{R}\), por \(\rm{Iso}([a,b])\) denotamos al conjunto 
+          de todas las isometrías  de \([a,b]\) en \([a,b]\).  Es decir \(f\in \rm{Iso}([a,b])\) sii 
+          \(f:[a,b]\to [a,b]\) y \(d(x,y)=d(f(x),f(y))\), para toda \(x,y\in [a,b]\).
+        </p>
+        <p>
+          Prueba que \(\rm{Iso}([a,b])\) es un subconjunto compacto de \(C([a,b])\). 
+        </p>
+
+
+      </div>
+
+
+
+
 
 
       <div class="ejercicio-box">
@@ -1424,8 +1443,11 @@
 
 
 
-        <div class="definicion-box">
-          <h2 class="number-title"> Definición </h2>
+
+
+        <div class="ejercicio-box">
+          <h2 class="number-title"> Ejercicio </h2>
+
           <p>
             Sea \(X\) un conjunto cualquiera y 
             \((Y,\rho)\) un espacio métrico. Decimos que una
@@ -1440,20 +1462,12 @@
             \]
           </p>
 
-        </div>
-
-
-        <div class="teorema-box">
-          <h2 class="number-title"> Teorema </h2>
-          <p>
-            Sea \((Y,\rho)\) un espacio métrico completo y \(X\) un conjunto cualquiera.
-          </p>
           <p>
             Sea \((f_n:X\to Y)_{n=1}^\infty\) es una sucesión
             de funciones que es uniformemente de Cauchy en \(X\).
           </p>
           <p>
-            Entonces existe \(f:X\to Y\) tal que
+            Prueba que existe \(f:X\to Y\) tal que
             \((f_n)_{n=1}^\infty\) converge uniformemente a \(f\) en \(X\).
           </p>
 
@@ -1734,7 +1748,7 @@
       </div>
 --> 
 
-      <div class="quiz-box">
+      <!--<div class="quiz-box">
         <h2> Quiz  </h2>
         <ol>
             <li>
@@ -1750,7 +1764,7 @@
               también es uniformemente continua.
              </li>
         </ol>
-        </div>
+        </div>-->
   
 
 
