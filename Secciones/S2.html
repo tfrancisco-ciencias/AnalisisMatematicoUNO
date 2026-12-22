@@ -428,7 +428,12 @@
             Geométricamente sabemos que cualquier función
             que esté en \(B_r(f)\) tiene la propiedad de que su gráfica
             queda dentro de la franja centrada en la gráfica de \(f\)
-            de radio \(r\).
+            de radio \(r\). Nos concentramos en el caso \(0< r < 1 \)
+            pues para convergencia uniforme queremos que eventualmente \(f_n\) 
+            se aproxime a \(f\). 
+
+          </p>
+          <p>
 
             Ahora, ya que cualquiera de las funciones \(f_n\) es continua
             y \(f\) tiene una discontinuidad de salto en \(x=1\), ninguna
@@ -436,6 +441,7 @@
             contenida en dicha franja, por lo tanto la sucesión no
             converge uniformemente a \(f\).
           </p>
+          <p>
             El segundo método es estimar las normas \(\|f_n-f\|_\infty\). Ya que
             el punto \(x=1\) parace especial notamos que
             \(|f_n(1)-f(1)|=|1-1|=0\), por lo que el supremo
@@ -452,7 +458,8 @@
             \]
             Por lo tanto, \(\|f_n-f\|_\infty=1\), para toda \(n\), y
             la sucesión no converge uniformemente.
-          </p>
+          </p>        
+    
           <p>
             Segundo inciso.
           </p>
@@ -469,7 +476,7 @@
                 Para \(n\) impar \(f_n\) es estrictamente creciente en \((-1,1]\)
                 y por lo tanto
                 \[
-                \sup_{x\in [a,b]}\{|f_n(x)|\}=|b|^n
+                \sup_{x\in [a,b]}\{|f_n(x)|\}=\max\{|a|^n,|b|^n\}
                 \]
               </li>
               <li>
