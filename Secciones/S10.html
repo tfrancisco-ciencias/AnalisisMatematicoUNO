@@ -124,7 +124,7 @@
           \]
         </p>
         <p>
-          Nota: lo más importante es que la misma \(\varepsilon\) sirve para toda \(a\in A\).
+          Nota: lo más importante es que la misma \(N\) sirve para toda \(a\in A\).
         </p>
           </p>
       </div>
@@ -416,7 +416,7 @@
         </p>
         <p>
           para toda \(\varepsilon >0\) existe una \(\delta >0 \) que cumple con la propiedad de que si 
-          \(x,y\in X\) satisfacen \(d(x,y)< \delta\) entonces   \(d_Y(f(x),f(y))< \delta \), para toda \(f\in \mathcal{F}\).
+          \(x,y\in X\) satisfacen \(d(x,y)< \delta\) entonces   \(d_Y(f(x),f(y))< \varepsilon \), para toda \(f\in \mathcal{F}\).
         </p>
         <p>
           En otras palabras, todas la funciones en la familia \(\mathcal{F}\) son uniformemente continuas y además 
@@ -467,8 +467,8 @@
           </p>
           <p>
             Finalmente probamos que para toda \(f\in \mathcal{F}\), \(\delta\) sirve como la de la continuidad 
-            uniforme. Sea \(x,y\in X\) con \(d(x,y)<\delta\). Ya que \(\{f_1,\dots, f_n\}\) es una \(\varepsilon\)-red 
-            de \(\mathcal{F}\), existe \(f_i\) tal que \(d_\infty(f,f_i) < \varepsilon \). Se sigue que: 
+            uniforme. Sea \(x,y\in X\) con \(d(x,y)<\delta\). Ya que \(\{f_1,\dots, f_n\}\) es una \(\varepsilon/3\)-red 
+            de \(\mathcal{F}\), existe \(f_i\) tal que \(d_\infty(f,f_i) < \varepsilon/3 \). Se sigue que: 
             \begin{eqnarray*} 
             d_Y(f(x),f(y)) &\leq  & d_Y(f(x),f_i(x))+ d_Y(f_i(x),f_i(y))+ d_Y(f_i(y),f(y)) \\
             &\leq & 2d_\infty( f,f_i)+ d_Y(f_i(x),f_i(y)) \\
@@ -525,7 +525,7 @@
         </p>
         <p>
           Para  \(\frac{\varepsilon}{4}\) sea \(\delta>0 \) la de la equicontinuidad uniforme para \(\mathcal{F}\).
-          Es decir, si \(d_Y(x,y)< \delta\) entonces  \(d_Y(f(x),f(y))< \frac{\varepsilon}{4}\), para toda \(f\in \mathcal{F}\).
+          Es decir, si \(d_X(x,y)< \delta\) entonces  \(d_Y(f(x),f(y))< \frac{\varepsilon}{4}\), para toda \(f\in \mathcal{F}\).
         </p>
         <p>
           Al ser \((X,d_X)\) compacto existe \(\{x_1,\dots, x_k\}\)  una \(\delta\)-red, es decir 
@@ -654,6 +654,19 @@
 
         </p>-->
       </div>
+
+
+      <button class="respButton hvr-grow flexbox"> Video </button>
+          <div class="resp-box flexbox">
+            <div class="flexbox">
+              <iframe width="500" height="400" class="video"
+              src="https://www.youtube.com/embed/zMRRHuxuujQ"
+              referrerpolicy="strict-origin-when-cross-origin" 
+              allowfullscreen="true"> 
+              </iframe>
+            </div>
+          </div>
+
       </div>
 
 
